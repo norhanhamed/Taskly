@@ -2,7 +2,11 @@
 export default function Navbar() {
   return (
     <>
-      <h2>Navbar</h2>
+    <div className="bg-red-500">
+
+            <h2>Navbar</h2>
+
+    </div>
     </>
   )
 }
