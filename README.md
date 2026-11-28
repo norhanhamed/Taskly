@@ -1,75 +1,19 @@
-# React + TypeScript + Vite
+## Shared Components
+| # | Component | Description | Used In | Screenshot |
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+| 1 | Navbar | Application top navigation | All authenticated pages | (./screenshots/navbar.JPGE) |
 
-Currently, two official plugins are available:
+| 2 | Sidebar | Main application navigation | Dashboard, Projects, ... | (./screenshots/sidebar.JPGE) |
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| 3 | Button | Primary/secondary application actions | Multiple screens | (./screenshots/button.JPGE) |
 
-## React Compiler
+| 4 | Input | Standard text input | Login, Add Project, ... | (./screenshots/input.JPGE)  |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| 5 | project-card | card in projects page | in project Epics | (./screenshots/project-card.JPGE) |
 
-## Expanding the ESLint configuration
+| 6 | task-card | card in Task Board view page | in  Task Board view page | (./screenshots/task-card.JPGE) |      
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+| 7 |  project-member-item | card or item in  project-members page | in   project-members page | (./screenshots/project-member-item.JPGE) | 
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+| 8 | statistic-card | card in statistic Dashbord page | in  statistic Dashbord  page | (./screenshots/statistic-Dashbord -card.JPGE) |      
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
