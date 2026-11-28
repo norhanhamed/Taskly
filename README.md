@@ -1,7 +1,7 @@
 ## Shared Components
 | # | Component | Description | Used In | Screenshot |
 
-| 1 | Navbar | Application top navigation | All authenticated pages | ./screenshots/navbar.JPGE |
+| 1 | Navbar | Application top navigation | All authenticated pages | ./screenshots/navbar.jpge |
 
 | 2 | Sidebar | Main application navigation | Dashboard, Projects, ... | ./screenshots/sidebar.JPGE |
 
